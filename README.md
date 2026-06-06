@@ -9,7 +9,9 @@
 
 ## Project Description
 
-Smart Electronics Shop is a modern e-commerce web application designed for a local electronics business in Rwanda. The system allows customers to browse electronics products, view categories, add products to a shopping cart, update cart quantities, checkout, and receive order confirmation.
+Smart Electronics Shop is a modern e-commerce web application designed for a local electronics business in Rwanda. The system allows customers to browse electronics products, view product categories, add products to a shopping cart, update cart quantities, checkout, and receive order confirmation.
+
+The application includes a responsive user interface, product browsing, shopping cart, checkout process, Docker support, and CI/CD pipeline.
 
 The project was developed as a final project for the E-Commerce and Web Application course.
 
